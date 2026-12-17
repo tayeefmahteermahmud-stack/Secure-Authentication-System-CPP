@@ -9,10 +9,8 @@
 - User Login
 - Security Information
 
-## Language
--C++
+## Language: C++
 
-## Project Status
--In Development
+## Project Status: In Development
 
 More features will be added soon.
